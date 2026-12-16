@@ -174,6 +174,7 @@ pub enum UiLanguage {
     System,
     English,
     Japanese,
+    Vietnamese,
 }
 
 impl UiLanguage {
@@ -188,6 +189,7 @@ impl UiLanguage {
         match self {
             Self::English => "en",
             Self::Japanese => "ja",
+            Self::Vietnamese => "vi",
             Self::System => system_locale(),
         }
     }
@@ -206,6 +208,8 @@ fn supported_locale(requested: &str) -> Option<&'static str> {
         Some("ja")
     } else if requested.starts_with("en") {
         Some("en")
+    } else if requested.starts_with("vi") {
+        Some("vi")
     } else {
         None
     }
@@ -374,6 +378,8 @@ mod tests {
         assert_eq!(s.ui_language, super::UiLanguage::System);
         let s: Settings = serde_json::from_str(r#"{"ui_language":"japanese"}"#).unwrap();
         assert_eq!(s.ui_language, super::UiLanguage::Japanese);
+        let s: Settings = serde_json::from_str(r#"{"ui_language":"vietnamese"}"#).unwrap();
+        assert_eq!(s.ui_language, super::UiLanguage::Vietnamese);
         assert_eq!(s.theme, super::ThemeSetting::System);
         let s: Settings = serde_json::from_str(r#"{"theme":"dark"}"#).unwrap();
         assert_eq!(s.theme, super::ThemeSetting::Dark);
