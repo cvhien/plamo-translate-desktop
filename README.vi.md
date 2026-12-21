@@ -45,7 +45,7 @@ Các khung vẫn không vừa sẽ giữ nguyên toàn bộ bản dịch gốc c
 
 PLaMo là nhãn hiệu thương mại của Preferred Networks, Inc.
 
-## Tải về
+## Tải về<a name="tai-ve"></a>
 
 Các gói cho Windows (x86_64), Linux (x86_64) và macOS (Apple Silicon) có trên trang [Releases](https://github.com/tanakh/plamo-translate-desktop/releases), cùng với các giá trị kiểm tra tổng SHA-256 tại `SHA256SUMS.txt`. Cho những thay đổi mới nhất, hãy xây dựng từ mã nguồn (bên dưới).
 
@@ -104,7 +104,7 @@ Host sử dụng mô hình và thiết bị được chọn trong ứng dụng, 
 Để cập nhật ứng dụng ngay tại chỗ, hãy thả host và đóng ứng dụng trước (host vẫn giữ các tệp của mình mở). Nếu bạn di chuyển thư mục của ứng dụng, hãy chọn Kết nối một lần nữa. **Ngắt kết nối** trong cùng phần này sẽ xóa đăng ký khỏi các trình duyệt (trên Windows, khỏi registry); hãy thực hiện việc này trước khi xóa ứng dụng.
 Các trình duyệt được cài đặt dưới dạng gói Snap hoặc Flatpak trên Linux không thể khởi chạy host.
 
-### Không dùng ứng dụng
+### Không dùng ứng dụng<a name="khong-dung-ung-dung"></a>
 
 Tiện ích mở rộng cũng có thể tự dịch, với mô hình chạy trong trình duyệt ([wllama](https://github.com/ngxson/wllama): llama.cpp được biên dịch sang WebAssembly).
 
