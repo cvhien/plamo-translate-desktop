@@ -830,7 +830,7 @@ models.quality_unknown:
 models.metric_ja:
   en: Ja↔En
   ja: 日英
-  vi: Tiếng Nhật↔Tiếng Anh
+  vi: Nhật↔Anh
 models.metric_multi:
   en: Multilingual
   ja: 多言語
